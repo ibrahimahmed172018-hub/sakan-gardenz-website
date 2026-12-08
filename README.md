@@ -40,7 +40,7 @@ Tests: `pytest`
 |--------|---------------|--------------|
 | GET    | /api/health   | Status check |
 | POST   | /api/leads    | Validates an interest form (name, Egyptian mobile, unit, payment, time, lang), logs it, returns a ready WhatsApp link. Not wired to the site yet. |
-| GET    | /api/docs     | Swagger UI |
+| GET    | /api/docs     | Swagger UI (local and preview only, hidden in production) |
 
 ## Adding a feature
 

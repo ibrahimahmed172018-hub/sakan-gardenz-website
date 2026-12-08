@@ -17,12 +17,15 @@ logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(messag
 
 
 def create_app() -> FastAPI:
+    # API docs are only exposed locally and on (login-protected) previews,
+    # never on the public production site.
+    show_docs = not settings.is_production
     app = FastAPI(
         title=settings.app_name,
         version=__version__,
-        docs_url="/api/docs",
+        docs_url="/api/docs" if show_docs else None,
         redoc_url=None,
-        openapi_url="/api/openapi.json",
+        openapi_url="/api/openapi.json" if show_docs else None,
     )
 
     if settings.cors_origins:

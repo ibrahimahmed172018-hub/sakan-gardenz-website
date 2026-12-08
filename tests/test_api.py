@@ -24,5 +24,23 @@ def test_lead_rejects_bad_phone():
     assert r.status_code == 422
 
 
-def test_docs_available():
+def test_docs_available_outside_production():
     assert client.get("/api/docs").status_code == 200
+
+
+def test_docs_hidden_in_production(monkeypatch):
+    monkeypatch.setenv("VERCEL_ENV", "production")
+    import importlib
+
+    import backend.config
+    import backend.main
+
+    importlib.reload(backend.config)
+    importlib.reload(backend.main)
+    prod = TestClient(backend.main.app)
+    assert prod.get("/api/docs").status_code == 404
+    assert prod.get("/api/openapi.json").status_code == 404
+    assert prod.get("/api/health").status_code == 200
+    monkeypatch.delenv("VERCEL_ENV")
+    importlib.reload(backend.config)
+    importlib.reload(backend.main)
