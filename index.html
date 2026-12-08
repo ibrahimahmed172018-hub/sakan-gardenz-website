@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sakan Gardenz | سكن جاردنز</title>
+<meta name="claude:search" content="موقع تعريفي ثنائي اللغة (عربي وإنجليزي) لشركة تطوير عقاري ومشروعها الأول، برج سكني في طنطا. يعرض صور البرج نهاراً وليلاً، ومسقط الدور التفاعلي، ونماذج الشقق بمقاساتها، والمميزات، والموقع، وفورم لتسجيل الاهتمام. Bilingual Arabic/English real estate developer website in green and beige.">
+<meta name="description" content="Sakan Gardenz – برج سكني في طنطا، جاردن الجديدة. شقق 118 إلى 138 م² بتصميم ذكي وخصوصية تامة.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: هادي، راقي، سكني — ثقة قبل البيع
+   IDEA: بروشور مبيعات معماري مفتوح على الشاشة
+   PICTURE: ريندر البرج نهار/ليل كبطل الصفحة + مسقط الدور التفاعلي
+   COLOUR+TYPE: أخضر الغابة مسيطر، بيج البرج أرضية، أخضر الورقة لمسة؛ Alexandria للعربي + Poppins للإنجليزي
+   LAYOUT: هيدر ثابت، بطل كامل العرض، أشرطة متبادلة الألوان حتى الفوتر */
+:root{color-scheme:light dark;--forest:#093E24;--leaf:#86BE2F;--bg:light-dark(#F6F2EA,#0b1a12);--card:light-dark(#fff,#11261a);--ink:light-dark(#14241b,#eef2ea);--mute:light-dark(#5b6b61,#a9b8ad);--line:light-dark(#e4ddcf,#22382b);--band:light-dark(#093E24,#06291a);--ff:Alexandria,Poppins,system-ui,sans-serif}
+:root[lang=en]{--ff:Poppins,Alexandria,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--ff);overflow-x:clip}
+h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance;font-weight:700}
+h2{font-size:clamp(28px,4vw,42px)}img{max-width:100%;display:block}
+a{color:inherit}.wrap{max-width:1240px;margin-inline:auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:500 16px var(--ff);text-decoration:none;border:0;cursor:pointer}
+.btn.p{background:var(--leaf);color:#093E24}.btn.o{border:1.5px solid currentColor;background:none;color:inherit}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+.kick{color:var(--leaf);font-weight:500;margin-bottom:10px;display:block}.temp{font-size:13px;color:var(--mute);background:light-dark(#fff6d9,#2c2a14);border-radius:6px;padding:2px 8px;display:inline-block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px Poppins,sans-serif;color:var(--forest);white-space:nowrap}
+:root[data-theme=dark] .brand{color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .brand{color:#fff}}
+.brand img{height:44px;width:auto}
+.nav{display:flex;gap:22px;margin-inline-start:auto;font-size:15px}.nav a{text-decoration:none;color:var(--mute)}.nav a:hover{color:var(--ink)}
+.hd .btn{min-height:42px;padding:0 18px;font-size:15px}
+.lang{min-width:44px;min-height:42px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Poppins,Alexandria,sans-serif;cursor:pointer;padding:0 12px}
+@media(max-width:960px){.nav{display:none}.lang{margin-inline-start:auto}}
+@media(max-width:420px){.brand span{display:none}}
+</style>
+<header class="hd"><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/icon.png" alt="Sakan Gardenz"><span>Sakan Gardenz</span></a>
+  <nav class="nav"><a href="#project" data-k="n1">المشروع</a><a href="#units" data-k="n2">الشقق</a><a href="#features" data-k="n3">المميزات</a><a href="#location" data-k="n4">الموقع</a><a href="#about" data-k="n5">عن الشركة</a><a href="#contact" data-k="n6">تواصل</a></nav>
+  <button class="lang" id="lang" aria-label="English">EN</button>
+  <a class="btn p" href="#interest" data-k="cta">سجّل اهتمامك</a>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--band);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.hero h1{font-size:clamp(38px,5.6vw,68px);line-height:1.1}.hero h1 span{color:var(--leaf)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#cfe0d4;max-width:30em;margin:18px 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}.chip{border:1px solid #2f6b4b;border-radius:999px;padding:6px 14px;font-size:14px;color:#dfeee3}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.shot{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:1/1.02;box-shadow:0 30px 60px -20px #000a}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .8s}
+.shot .n{opacity:0}.shot.night .n{opacity:1}
+.tog{position:absolute;bottom:14px;inset-inline-start:14px;display:flex;background:#000b;border-radius:999px;padding:4px}
+.tog button{border:0;background:none;color:#fff;font:500 14px var(--ff);padding:8px 16px;border-radius:999px;cursor:pointer;min-height:40px}
+.tog button[aria-pressed=true]{background:var(--leaf);color:var(--forest)}
+.note{position:absolute;top:12px;inset-inline-end:12px;font-size:12px;background:#0008;padding:3px 10px;border-radius:999px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.shot{aspect-ratio:1/1}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="kick" data-k="hk">مشروعنا الأول · Sakan Gardenz Tower</span>
+    <h1 data-k="h1">حياة راقية<br><span>تبدأ من هنا</span></h1>
+    <p data-k="hp">برج سكني في قلب طنطا الجديدة، بتصميم ذكي يستفيد من كل متر، وخصوصية تامة لكل شقة.</p>
+    <div class="chips"><span class="chip" data-k="loc">طنطا · جاردن الجديدة</span><span class="chip" data-k="c2">شقق 118 – 138 م²</span><span class="chip" data-k="c3">مرخّص 2026</span></div>
+    <div class="acts"><a class="btn p" href="#units" data-k="b1">اكتشف الشقق</a><a class="btn o" href="#interest" data-k="b2">احجز استشارة</a></div>
+  </div>
+  <div class="shot" id="shot">
+    <img src="assets/front-day.jpg" alt="Sakan Gardenz Tower">
+    <img class="n" src="assets/front-night.jpg" alt="Sakan Gardenz Tower" loading="lazy">
+    <span class="note" data-k="ill">صور توضيحية</span>
+    <div class="tog" role="group"><button aria-pressed="true" data-t="d" data-k="day">نهاراً</button><button aria-pressed="false" data-t="n" data-k="night">ليلاً</button></div>
+  </div>
+</div></section>
+
+<style>
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding:26px max(5vw,16px)}
+.st{padding:6px 18px;border-inline-start:1px solid var(--line)}.st:first-child{border:0}
+.st b{display:block;font:700 clamp(24px,3vw,34px) Poppins,Alexandria,sans-serif;color:var(--forest);direction:ltr;text-align:right}
+:root[dir=ltr] .st b{text-align:left}
+:root[data-theme=dark] .st b{color:var(--leaf)}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .st b{color:var(--leaf)}}
+.st span{color:var(--mute);font-size:14px}
+@media(max-width:700px){.stats .wrap{grid-template-columns:1fr 1fr;row-gap:18px}.st:nth-child(3){border:0}}
+</style>
+<div class="stats"><div class="wrap">
+  <div class="st"><b>4</b><span data-k="s1">نماذج شقق في الدور</span></div>
+  <div class="st"><b>118–138</b><span data-k="s2">متر مربع للشقة</span></div>
+  <div class="st"><b>12</b><span data-k="s3">مكان انتظار بالجراج</span></div>
+  <div class="st"><b>3 + 2</b><span data-k="s4">غرف نوم وحمامات لكل شقة</span></div>
+</div></div>
+
+<style>
+.ov{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.ov p{color:var(--mute);font-size:17px}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.gal figure{flex:0 0 86%;scroll-snap-align:start;margin:0;position:relative}
+.gal img{border-radius:18px;aspect-ratio:4/3.2;object-fit:cover;width:100%}
+.gal figcaption{position:absolute;bottom:12px;inset-inline-start:12px;background:#000a;color:#fff;font-size:13px;padding:4px 12px;border-radius:999px}
+.gn{display:flex;gap:8px;margin-top:10px}.gn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+@media(max-width:800px){.ov{grid-template-columns:1fr}}
+</style>
+<section class="band" id="project"><div class="wrap ov">
+  <div>
+    <span class="kick" data-k="pk">عن المشروع</span>
+    <h2>Sakan Gardenz Tower</h2>
+    <p data-k="p1">برج سكني بطابع كلاسيكي معاصر: شبابيك مقوّسة، تراسات خضراء في كل شقة، وروف جاردن بمظلات خشبية فوق البرج. الدور الأرضي واجهات تجارية تخدم السكان، وتحت البرج جراج منظم بمدخل مباشر للسلالم والأسانسير.</p>
+    <p data-k="p2">كل دور فيه 4 شقق فقط حوالين قلب الخدمات، عشان كل شقة تاخد واجهتين وتهوية وإضاءة طبيعية.</p>
+    <span class="temp" data-k="t1">نص مؤقت — يُراجع مع الشركة</span>
+  </div>
+  <div>
+    <div class="gal" id="gal" tabindex="0">
+      <figure><img src="assets/rear-day.jpg" alt="" loading="lazy"><figcaption data-k="g1">الواجهة الخلفية · نهاراً</figcaption></figure>
+      <figure><img src="assets/rear-night.jpg" alt="" loading="lazy"><figcaption data-k="g2">الواجهة الخلفية · ليلاً</figcaption></figure>
+      <figure><img src="assets/hero.jpg" alt="" loading="lazy"><figcaption data-k="g3">منظور البرج</figcaption></figure>
+      <figure><img src="assets/parking.jpg" alt="" loading="lazy"><figcaption data-k="g4">الجراج · 12 مكان</figcaption></figure>
+    </div>
+    <div class="gn"><button data-d="-1" id="gprev" aria-label="previous">→</button><button data-d="1" id="gnext" aria-label="next">←</button></div>
+  </div>
+</div></section>
+
+<style>
+.unitsec{background:var(--card);border-block:1px solid var(--line)}
+.ug{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:32px;align-items:start}
+.plan{position:relative;border-radius:18px;overflow:hidden;background:#efe8dc;direction:ltr}
+.plan img{width:100%}
+.zone{position:absolute;border:0;background:transparent;cursor:pointer;transition:background .25s;border-radius:6px}
+.zone:hover,.zone.on{background:#093E2440;box-shadow:inset 0 0 0 3px var(--forest)}
+.zone span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--forest);color:#fff;font:700 14px Poppins,sans-serif;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px var(--ff);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--forest);color:#fff;border-color:var(--forest)}
+.uh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.uh b{font:700 clamp(30px,4vw,44px) Poppins,sans-serif;color:var(--leaf)}
+.uplan{border-radius:14px;margin:16px 0;background:#efe8dc;max-height:340px;object-fit:contain;width:100%}
+table{width:100%;border-collapse:collapse;font-size:15px}td{padding:9px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:end;font-family:Poppins,sans-serif;white-space:nowrap}
+.uact{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.uact .btn.o{color:var(--ink)}
+@media(max-width:860px){.ug{grid-template-columns:1fr}}
+</style>
+<section class="band unitsec" id="units"><div class="wrap">
+  <span class="kick" data-k="uk">نماذج الشقق</span>
+  <h2 data-k="uh">اختار شقتك من مسقط الدور</h2>
+  <p style="color:var(--mute);max-width:40em" data-k="up">دوس على أي شقة في المسقط أو اختارها من التبويبات تحت، وهتظهر لك المساحة ومقاسات كل غرفة.</p>
+  <div class="ug">
+    <div class="plan" id="plan">
+      <img src="assets/typical.jpg" alt="Typical floor plan" loading="lazy">
+      <button class="zone" data-u="3" style="left:2%;top:1%;width:43%;height:47%"><span></span></button>
+      <button class="zone" data-u="2" style="left:46%;top:1%;width:50%;height:48%"><span></span></button>
+      <button class="zone" data-u="0" style="left:3%;top:50%;width:48%;height:48%"><span></span></button>
+      <button class="zone" data-u="1" style="left:52%;top:51%;width:46%;height:48%"><span></span></button>
+    </div>
+    <div>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div id="unit"></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.fg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.f svg{width:40px;height:40px;color:var(--leaf);margin-bottom:12px}.f h3{font-size:19px;margin-bottom:6px}.f p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:900px){.fg{grid-template-columns:1fr 1fr}}@media(max-width:560px){.fg{grid-template-columns:1fr}}
+</style>
+<section class="band" id="features"><div class="wrap">
+  <span class="kick" data-k="fk">ليه Sakan Gardenz</span>
+  <h2 data-k="fh">تفاصيل محسوبة لحياة أهدى</h2>
+  <div class="fg" id="fg"></div>
+</div></section>
+
+<style>
+.loc{background:var(--band);color:#fff}
+.lg{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,4vw,56px);align-items:center}
+.lg p{color:#cfe0d4}.map{border-radius:20px;overflow:hidden;min-height:380px;background:#0f4a2d;position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapfb{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:12px;padding:24px;background:radial-gradient(circle at 50% 45%,#1c6b43,#0b3b24)}
+.pin{width:54px;height:54px;margin:auto;color:var(--leaf)}
+@media(max-width:800px){.lg{grid-template-columns:1fr}}
+</style>
+<section class="band loc" id="location"><div class="wrap lg">
+  <div>
+    <span class="kick" data-k="n4">الموقع</span>
+    <h2 data-k="loc">طنطا · جاردن الجديدة</h2>
+    <p data-k="lp">موقع استراتيجي في منطقة واعدة بنمو عمراني مستمر، وقريب من الخدمات والمحاور الرئيسية، فسهل توصل لكل اللي تحتاجه.</p>
+    <a class="btn p" href="https://maps.app.goo.gl/JC3YKr7NVsroaeFj9" target="_blank" rel="noopener" data-k="gm">افتح في جوجل ماب</a>
+  </div>
+  <div class="map" id="map"></div>
+</div></section>
+
+<style>
+.ab{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center}
+.ab p{color:var(--mute);font-size:17px}
+.vals{display:grid;gap:12px}.v{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.v b{flex:none;width:42px;height:42px;border-radius:12px;background:var(--forest);color:var(--leaf);display:grid;place-content:center;font-family:Poppins}
+.v h3{font-size:17px}.v p{margin:2px 0 0;font-size:14px}
+.lic{margin-top:22px;display:inline-flex;gap:14px;align-items:center;border:1.5px dashed var(--leaf);border-radius:14px;padding:12px 18px;flex-wrap:wrap}
+.lic small{color:var(--mute);display:block}.lic b{font-family:Poppins;letter-spacing:.5px}
+@media(max-width:800px){.ab{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap ab">
+  <div>
+    <span class="kick" data-k="n5">عن الشركة</span>
+    <h2 data-k="ah">Sakan Gardenz للتطوير العقاري</h2>
+    <p data-k="a1">شركة تطوير عقاري ناشئة في طنطا، بتبني مشاريع سكنية تجمع بين التصميم الذكي والخصوصية والمساحات الخضرا. اسمنا جاي من فكرتنا: سكن يعيش مع الطبيعة.</p>
+    <p data-k="a2">بنلتزم بالشفافية في كل خطوة، من الترخيص لحد التسليم، وبنشارك عملاءنا مراحل التنفيذ أول بأول.</p>
+    <span class="temp" data-k="t2">نص مؤقت — في انتظار نبذة الشركة وخبرة الفريق</span><br>
+    <div class="lic"><div><small data-k="ln">رقم الترخيص</small><b>195820260100458</b></div><div><small data-k="ld">تاريخ الترخيص</small><b dir="ltr">5/10/2026</b></div></div>
+  </div>
+  <div class="vals">
+    <div class="v"><b>1</b><div><h3 data-k="v1">الشفافية</h3><p data-k="v1p">كل الأوراق والتراخيص متاحة للعميل.</p></div></div>
+    <div class="v"><b>2</b><div><h3 data-k="v2">الالتزام</h3><p data-k="v2p">جدول تنفيذ واضح ومتابعة دورية للموقع.</p></div></div>
+    <div class="v"><b>3</b><div><h3 data-k="v3">الجودة</h3><p data-k="v3p">تشطيبات وخامات مختارة بعناية.</p></div></div>
+  </div>
+</div></section>
+
+<style>
+.ints{background:var(--card);border-block:1px solid var(--line)}
+.ig{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,56px)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;color:var(--mute)}label.w{grid-column:1/-1}
+input,select{font:16px var(--ff);min-height:50px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.ok{grid-column:1/-1;background:color-mix(in srgb,var(--leaf) 18%,transparent);border-radius:14px;padding:16px;display:none}
+.ppl{display:grid;gap:12px;margin-top:22px}.pp{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.pp b{display:block}.pp span{font-family:Poppins;direction:ltr;display:inline-block}.pp .btn{min-height:42px}
+@media(max-width:820px){.ig{grid-template-columns:1fr}}@media(max-width:480px){form{grid-template-columns:1fr}}
+</style>
+<section class="band ints" id="interest"><div class="wrap ig">
+  <div id="contact">
+    <span class="kick" data-k="ck">تواصل معانا</span>
+    <h2 data-k="ch">سجّل اهتمامك واعرف الأسعار وأنظمة السداد</h2>
+    <p style="color:var(--mute)" data-k="cp">سيب بياناتك وفريق المبيعات هيتواصل معاك، أو كلّم المهندسين مباشرة.</p>
+    <div class="ppl">
+      <div class="pp"><div><b data-k="e1">م/ عبد الله عادل</b><span>01289449407</span></div><div style="display:flex;gap:8px"><a class="btn p" href="https://wa.me/201289449407" target="_blank" rel="noopener" data-k="wa">واتساب</a><a class="btn o" href="tel:01289449407" data-k="call">اتصال</a></div></div>
+      <div class="pp"><div><b data-k="e2">م/ محمد إسماعيل</b><span>01115661717</span></div><div style="display:flex;gap:8px"><a class="btn p" href="https://wa.me/201115661717" target="_blank" rel="noopener" data-k="wa">واتساب</a><a class="btn o" href="tel:01115661717" data-k="call">اتصال</a></div></div>
+    </div>
+  </div>
+  <form id="f" novalidate>
+    <label><span data-k="l1">الاسم</span><input id="fn" required autocomplete="name"></label>
+    <label><span data-k="l2">رقم الموبايل</span><input id="fp" type="tel" required inputmode="tel" dir="ltr" autocomplete="tel"></label>
+    <label><span data-k="l3">الشقة اللي مهتم بيها</span><select id="fu"></select></label>
+    <label><span data-k="l4">طريقة الدفع</span><select id="fy"></select></label>
+    <label class="w"><span data-k="l5">أنسب وقت للتواصل</span><select id="ft"></select></label>
+    <button class="btn p" type="submit" style="grid-column:1/-1;justify-content:center" data-k="sb">ابعت بياناتي</button>
+    <div class="ok" id="ok" role="status"></div>
+  </form>
+</div></section>
+
+<style>
+.ft{background:#062a18;color:#cfe0d4;padding:48px max(5vw,16px) 28px}
+.ft .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:32px;align-items:center}
+.ft img{height:120px;width:auto}.ft nav{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}.ft a{text-decoration:none}
+.cp{text-align:center;font-size:13px;color:#7f9d89;margin-top:28px;border-top:1px solid #1a4a30;padding-top:18px}
+@media(max-width:760px){.ft .wrap{grid-template-columns:1fr;justify-items:center;text-align:center}}
+.fab{position:fixed;bottom:18px;left:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-content:center;box-shadow:0 10px 24px -6px #0007}
+.fab svg{width:30px;height:30px;fill:#fff}
+</style>
+<footer class="ft"><div class="wrap">
+  <img src="assets/logo-white.png" alt="Sakan Gardenz">
+  <nav><a href="#project" data-k="n1">المشروع</a><a href="#units" data-k="n2">الشقق</a><a href="#features" data-k="n3">المميزات</a><a href="#location" data-k="n4">الموقع</a><a href="#about" data-k="n5">عن الشركة</a><a href="#interest" data-k="n6">تواصل</a></nav>
+  <div style="font-size:14px"><span data-k="loc">طنطا · جاردن الجديدة</span><br><span dir="ltr">01289449407</span></div>
+</div><div class="cp" data-k="copy">© 2026 Sakan Gardenz للتطوير العقاري · جميع الصور توضيحية</div></footer>
+<a class="fab" id="fab" href="https://wa.me/201289449407" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
+
+<script>
+{
+const WA='201289449407';
+const EN={
+ n1:'Project',n2:'Apartments',n3:'Features',n4:'Location',n5:'About us',n6:'Contact',cta:'Register interest',
+ hk:'Our first project · Sakan Gardenz Tower',h1:'Refined living<br><span>starts here</span>',
+ hp:'A residential tower in the heart of new Tanta, smartly designed to make use of every metre, with full privacy for every apartment.',
+ loc:'Tanta · New Garden',c2:'Apartments 118 – 138 m²',c3:'Licensed 2026',b1:'Explore apartments',b2:'Book a consultation',ill:'Illustrative images',day:'Day',night:'Night',
+ s1:'Apartment layouts per floor',s2:'Square metres per apartment',s3:'Parking spaces',s4:'Bedrooms + bathrooms per apartment',
+ pk:'About the project',p1:'A residential tower with a contemporary classic character: arched windows, green terraces for every apartment and a rooftop garden under timber pergolas. The ground floor holds shopfronts that serve residents, and a basement garage leads straight to the stairs and lifts.',
+ p2:'Each floor has only 4 apartments around a central core, so every home gets two façades, cross-ventilation and natural light.',t1:'Placeholder text — to be reviewed with the company',
+ g1:'Rear façade · Day',g2:'Rear façade · Night',g3:'Tower view',g4:'Garage · 12 spaces',
+ uk:'Apartment types',uh:'Choose your apartment from the floor plan',up:'Tap any apartment on the plan, or pick it from the tabs, to see its area and every room size.',
+ fk:'Why Sakan Gardenz',fh:'Thoughtful details for a calmer life',
+ lp:'A strategic location in a promising, fast-growing district, close to services and main roads, so everything you need is within easy reach.',gm:'Open in Google Maps',
+ ah:'Sakan Gardenz Real Estate Development',a1:'A new real estate developer in Tanta, building residential projects that bring together smart design, privacy and green space. Our name says it: a home that lives with nature.',
+ a2:'We are committed to transparency at every step, from licensing to handover, and we share construction progress with our clients as it happens.',t2:'Placeholder text — awaiting company profile and team experience',
+ ln:'License no.',ld:'License date',v1:'Transparency',v1p:'All documents and permits are available to clients.',v2:'Commitment',v2p:'A clear schedule and regular site updates.',v3:'Quality',v3p:'Carefully selected finishes and materials.',
+ ck:'Contact us',ch:'Register your interest for prices and payment plans',cp:'Leave your details and our sales team will contact you, or call the engineers directly.',
+ e1:'Eng. Abdallah Adel',e2:'Eng. Mohamed Ismail',wa:'WhatsApp',call:'Call',
+ l1:'Name',l2:'Mobile number',l3:'Apartment of interest',l4:'Payment method',l5:'Best time to contact you',sb:'Send my details',
+ copy:'© 2026 Sakan Gardenz Real Estate Development · All images are illustrative'
+};
+const AR={};document.querySelectorAll('[data-k]').forEach(e=>{if(!(e.dataset.k in AR))AR[e.dataset.k]=e.innerHTML});
+const T={
+ ar:{apt:'شقة',m2:'م²',m:'م',sum:'3 غرف نوم · 2 حمام · ريسبشن وسفرة · تراسين',ask:'استفسر عن الشقة دي',price:'اطلب السعر',
+  rooms:['غرفة نوم 1','غرفة نوم 2','غرفة نوم 3','ريسبشن','سفرة','مطبخ','حمام 1','حمام 2','طرقة','تراس 1','تراس 2'],
+  msg:(n,a)=>`السلام عليكم، مهتم بشقة ${n} (${a} م²) في برج Sakan Gardenz وعايز أعرف السعر ونظام السداد`,
+  any:'أي شقة',pay:['تقسيط','كاش','لسه بفكر'],time:['الصبح','بعد الضهر','بالليل'],
+  F:[['خصوصية تامة','4 شقق بس في الدور، وتصميم يفصل مناطق النوم عن الاستقبال.'],['موقع استراتيجي','في قلب طنطا الجديدة، جاردن الجديدة.'],['منطقة واعدة','نمو عمراني مستمر وقيمة بتزيد مع الوقت.'],['قريب من كل حاجة','قرب الخدمات والمحاور الرئيسية وسهولة في الوصول.'],['روف جاردن وتراسات','مساحات خضرا فوق البرج وتراسين لكل شقة.'],['جراج 12 عربية','جراج منظم تحت البرج بمدخل مباشر للأسانسير.']],
+  mapfb:'الخريطة التفاعلية بتظهر هنا لما الموقع يترفع على الدومين',fab:'السلام عليكم، عايز أعرف تفاصيل برج Sakan Gardenz',
+  badN:'اكتب اسمك.',badP:'اكتب رقم موبايل مصري صحيح من 11 رقم.',thanks:n=>`شكراً ${n}، بياناتك جاهزة. دوس الزرار عشان تبعتها لفريق المبيعات على واتساب.`,send:'ابعت على واتساب',
+  lead:(o)=>`طلب اهتمام – Sakan Gardenz\nالاسم: ${o.n}\nالموبايل: ${o.p}\nالشقة: ${o.u}\nالدفع: ${o.y}\nالوقت: ${o.t}`,title:'Sakan Gardenz | سكن جاردنز'},
+ en:{apt:'Apartment',m2:'m²',m:'m',sum:'3 bedrooms · 2 bathrooms · reception & dining · 2 terraces',ask:'Ask about this apartment',price:'Request price',
+  rooms:['Bedroom 1','Bedroom 2','Bedroom 3','Reception','Dining','Kitchen','Bathroom 1','Bathroom 2','Corridor','Terrace 1','Terrace 2'],
+  msg:(n,a)=>`Hello, I'm interested in apartment ${n} (${a} m²) at Sakan Gardenz Tower and would like to know the price and payment plan.`,
+  any:'Any apartment',pay:['Instalments','Cash','Not sure yet'],time:['Morning','Afternoon','Evening'],
+  F:[['Full privacy','Only 4 apartments per floor, with sleeping areas set apart from living spaces.'],['Strategic location','In the heart of new Tanta, New Garden district.'],['Promising area','Continuous urban growth and rising value over time.'],['Close to everything','Near services and main roads, easy to reach.'],['Rooftop garden & terraces','Green space on the roof and two terraces per apartment.'],['12-car garage','An organised basement garage with direct lift access.']],
+  mapfb:'The interactive map appears here once the site is live on its domain',fab:'Hello, I would like details about Sakan Gardenz Tower',
+  badN:'Please enter your name.',badP:'Please enter a valid 11-digit Egyptian mobile number.',thanks:n=>`Thank you, ${n}. Your details are ready — tap the button to send them to our sales team on WhatsApp.`,send:'Send on WhatsApp',
+  lead:(o)=>`Interest request – Sakan Gardenz\nName: ${o.n}\nMobile: ${o.p}\nApartment: ${o.u}\nPayment: ${o.y}\nTime: ${o.t}`,title:'Sakan Gardenz | Real Estate Development'}
+};
+const U=[
+ {n:'01',a:132,img:'apt1',d:['3.25 × 3.79','3.10 × 4.40','3.10 × 3.50','3.05 × 3.20','3.99 × 5.55','2.80 × 3.00','1.10 × 1.70','2.00 × 2.25','1.00 × 4.00','1.00 × 3.50','1.00 × 2.90']},
+ {n:'02',a:132,img:'apt2',d:['3.17 × 3.30','3.10 × 4.50','3.42 × 3.80','3.12 × 3.30','3.95 × 4.60','2.25 × 2.75','1.10 × 1.70','1.90 × 2.60','1.00 × 3.95','1.00 × 3.15','1.00 × 3.00']},
+ {n:'03',a:138,img:'apt3',d:['3.30 × 3.70','3.30 × 5.90','3.90 × 3.80','3.00 × 4.05','4.10 × 5.70','2.25 × 2.60','1.00 × 1.80','2.00 × 2.39','1.10 × 9.10','1.00 × 3.60','1.00 × 3.20']},
+ {n:'04',a:118,img:'apt4',d:['3.00 × 3.60','3.10 × 4.75','3.28 × 3.71','3.16 × 3.76','2.60 × 3.50','2.18 × 2.59','1.20 × 1.90','1.85 × 2.42','1.00 × 7.10','1.00 × 3.10','1.00 × 3.10']}
+];
+const ic={shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',pin:'<path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',tree:'<circle cx="12" cy="9" r="6"/><path d="M12 15v6M9 21h6"/>',road:'<path d="M8 3L5 21M16 3l3 18M12 5v2M12 11v2M12 17v2"/>',leaf:'<path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19l8-8"/>',car:'<path d="M4 16v-4l2-5h12l2 5v4z"/><circle cx="8" cy="16" r="2"/><circle cx="16" cy="16" r="2"/>'};
+const FI=['shield','pin','tree','road','leaf','car'];
+const $=id=>document.getElementById(id);
+const tabs=$('tabs'),unit=$('unit'),fu=$('fu'),fy=$('fy'),ft=$('ft'),ok=$('ok');
+let L='ar',cur=0;
+
+function show(i){
+  cur=i;const u=U[i],t=T[L];
+  tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.u==i));
+  document.querySelectorAll('.zone').forEach(z=>z.classList.toggle('on',z.dataset.u==i));
+  unit.innerHTML=`<div class="uh"><h3 style="font-size:24px">${t.apt} ${u.n}</h3><b>${u.a} ${t.m2}</b></div>
+  <div style="color:var(--mute)">${t.sum}</div>
+  <img class="uplan" src="assets/${u.img}.jpg" alt="${t.apt} ${u.n}" loading="lazy">
+  <table>${u.d.map((d,k)=>`<tr><td>${t.rooms[k]}</td><td dir="ltr">${d} ${t.m}</td></tr>`).join('')}</table>
+  <div class="uact"><a class="btn p" href="https://wa.me/${WA}?text=${encodeURIComponent(t.msg(u.n,u.a))}" target="_blank" rel="noopener">${t.ask}</a><a class="btn o" href="#interest" data-pick="${i}">${t.price}</a></div>`;
+}
+function setLang(l){
+  L=l;const t=T[l],D=l==='en'?EN:AR,r=document.documentElement;
+  r.lang=l;r.dir=l==='en'?'ltr':'rtl';document.title=t.title;
+  document.querySelectorAll('[data-k]').forEach(e=>{const v=D[e.dataset.k];if(v!=null)e.innerHTML=v});
+  const lb=$('lang');lb.textContent=l==='en'?'ع':'EN';lb.setAttribute('aria-label',l==='en'?'العربية':'English');
+  tabs.innerHTML=U.map((u,i)=>`<button role="tab" aria-selected="false" data-u="${i}">${t.apt} ${u.n}</button>`).join('');
+  document.querySelectorAll('.zone').forEach(z=>{const u=U[z.dataset.u];z.querySelector('span').textContent=`${u.n} · ${u.a} ${t.m2}`;z.setAttribute('aria-label',`${t.apt} ${u.n}`)});
+  $('fg').innerHTML=t.F.map((f,k)=>`<div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${ic[FI[k]]}</svg><h3>${f[0]}</h3><p>${f[1]}</p></div>`).join('');
+  const keep=[fu.selectedIndex,fy.selectedIndex,ft.selectedIndex];
+  fu.innerHTML=[t.any,...U.map(u=>`${t.apt} ${u.n} · ${u.a} ${t.m2}`)].map(o=>`<option>${o}</option>`).join('');
+  fy.innerHTML=t.pay.map(o=>`<option>${o}</option>`).join('');ft.innerHTML=t.time.map(o=>`<option>${o}</option>`).join('');
+  [fu,fy,ft].forEach((s,k)=>s.selectedIndex=Math.max(0,keep[k]));
+  const ltr=l==='en';$('gprev').textContent=ltr?'←':'→';$('gnext').textContent=ltr?'→':'←';
+  $('fab').href=`https://wa.me/${WA}?text=${encodeURIComponent(t.fab)}`;
+  const fb=document.querySelector('.mapfb span');if(fb)fb.textContent=t.mapfb;
+  ok.style.display='none';
+  show(cur);
+  try{localStorage.setItem('sg-lang',l)}catch(e){}
+}
+
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.u)});
+$('plan').addEventListener('click',e=>{const z=e.target.closest('.zone');if(z){show(+z.dataset.u);if(innerWidth<860)unit.scrollIntoView({behavior:'smooth',block:'start'})}});
+unit.addEventListener('click',e=>{const a=e.target.closest('[data-pick]');if(a)fu.selectedIndex=+a.dataset.pick+1});
+$('lang').addEventListener('click',()=>setLang(L==='ar'?'en':'ar'));
+
+const shot=$('shot');
+shot.querySelectorAll('.tog button').forEach(b=>b.addEventListener('click',()=>{shot.classList.toggle('night',b.dataset.t==='n');shot.querySelectorAll('.tog button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+
+const gal=$('gal'),step=d=>gal.scrollBy({left:d*(L==='en'?1:-1)*gal.clientWidth*.86,behavior:'smooth'});
+$('gprev').addEventListener('click',()=>step(-1));$('gnext').addEventListener('click',()=>step(1));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')gal.scrollBy({left:-gal.clientWidth*.86,behavior:'smooth'});if(e.key==='ArrowRight')gal.scrollBy({left:gal.clientWidth*.86,behavior:'smooth'})});
+
+const map=$('map'),preview=/claude|anthropic/.test(location.hostname)||location.protocol==='file:';
+map.innerHTML=preview
+ ?`<div class="mapfb"><svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">${ic.pin}</svg><b>Sakan Gardenz Tower</b><span style="color:#cfe0d4;font-size:14px"></span></div>`
+ :`<iframe src="https://maps.google.com/maps?q=30.8104735,31.0062081&z=17&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Sakan Gardenz Tower map"></iframe>`;
+
+$('f').addEventListener('submit',e=>{
+  e.preventDefault();const t=T[L],n=$('fn'),p=$('fp');
+  ok.style.display='block';ok.textContent='';
+  if(!n.value.trim()){n.focus();ok.textContent=t.badN;return}
+  if(!/^01[0125]\d{8}$/.test(p.value.replace(/\D/g,''))){p.focus();ok.textContent=t.badP;return}
+  const s=document.createElement('div');s.textContent=t.thanks(n.value.trim());
+  const a=document.createElement('a');a.className='btn p';a.style.marginTop='12px';a.target='_blank';a.rel='noopener';
+  a.href=`https://wa.me/${WA}?text=${encodeURIComponent(t.lead({n:n.value.trim(),p:p.value,u:fu.value,y:fy.value,t:ft.value}))}`;a.textContent=t.send;
+  ok.append(s,a);
+});
+
+let start='ar';try{start=localStorage.getItem('sg-lang')||'ar'}catch(e){}
+setLang(start==='en'?'en':'ar');
+}
+</script>
+</body>
+</html>
