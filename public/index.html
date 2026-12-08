@@ -34,20 +34,21 @@ a{color:inherit}.wrap{max-width:1240px;margin-inline:auto}
 <body>
 
 <style>
-.hd{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{position:sticky;top:0;z-index:50;background:light-dark(#FBFAF6f2,color-mix(in srgb,var(--bg) 88%,transparent));backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .hd .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:none}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px Poppins,sans-serif;color:var(--forest);white-space:nowrap}
 :root[data-theme=dark] .brand{color:#fff}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .brand{color:#fff}}
-.brand img{height:44px;width:auto}
+.brand img{height:46px;width:auto}
+:root[data-theme=dark] .brand img{filter:brightness(0) invert(1)}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .brand img{filter:brightness(0) invert(1)}}
 .nav{display:flex;gap:22px;margin-inline-start:auto;font-size:15px}.nav a{text-decoration:none;color:var(--mute)}.nav a:hover{color:var(--ink)}
 .hd .btn{min-height:42px;padding:0 18px;font-size:15px}
 .lang{min-width:44px;min-height:42px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Poppins,Alexandria,sans-serif;cursor:pointer;padding:0 12px}
 @media(max-width:960px){.nav{display:none}.lang{margin-inline-start:auto}}
-@media(max-width:420px){.brand span{display:none}}
+@media(max-width:420px){.brand img{height:38px}}
 </style>
 <header class="hd"><div class="wrap">
-  <a class="brand" href="#top"><img src="assets/icon.png" alt="Sakan Gardenz"><span>Sakan Gardenz</span></a>
+  <a class="brand" href="#top"><img src="assets/logo-h.png" alt="Sakan Gardenz" width="157" height="46"></a>
   <nav class="nav"><a href="#project" data-k="n1">المشروع</a><a href="#units" data-k="n2">الشقق</a><a href="#features" data-k="n3">المميزات</a><a href="#location" data-k="n4">الموقع</a><a href="#about" data-k="n5">عن الشركة</a><a href="#contact" data-k="n6">تواصل</a></nav>
   <button class="lang" id="lang" aria-label="English">EN</button>
   <a class="btn p" href="#interest" data-k="cta">سجّل اهتمامك</a>
